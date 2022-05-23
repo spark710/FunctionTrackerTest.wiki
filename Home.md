@@ -13,8 +13,8 @@ Good Github wiki example - [https://github.com/Netflix/Hystrix/wiki](https://git
 ```
 **Function Name** : 
 **Programs** : 
-| **Input**                                   | **Output**                                 |
-| -------------                               | -------------                              |
+| **Input**                      | **Output**                    |
+| -------------                  | -------------                 |
 |                                |                               |
 |                                |                               |
 |                                |                               |
