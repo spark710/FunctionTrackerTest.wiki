@@ -11,11 +11,11 @@ Good Github wiki example - [https://github.com/Netflix/Hystrix/wiki](https://git
 ## Presets/Templates
 **Milestone Template**
 ```
-**Function Name** : 
-**Programs** : 
+**Function Name** : "type here"
+**Programs** : "type here"
 | **Input**                      | **Output**                    |
 | -------------                  | -------------                 |
-|                                |                               |
+| "type here"                    | "type here"                   |
 |                                |                               |
 |                                |                               |
 |                                |                               |
@@ -23,5 +23,5 @@ Good Github wiki example - [https://github.com/Netflix/Hystrix/wiki](https://git
 
 
 **Description**
-
+"type here"
 ```
