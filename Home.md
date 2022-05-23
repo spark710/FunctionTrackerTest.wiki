@@ -1,5 +1,7 @@
 Welcome to the Test wiki!
 
+## Contents
+
 [Presets/Templates](https://github.com/spark710/Test/wiki#presetstemplates)
 
 TESTIEE TEST
