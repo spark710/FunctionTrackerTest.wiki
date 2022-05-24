@@ -8,7 +8,8 @@ Good Github wiki example - [https://github.com/Netflix/Hystrix/wiki](https://git
 ## Contents
 
 [Presets/Templates](https://github.com/spark710/Test/wiki#presetstemplates)
-[@mention](https://github.com/spark710/Test/wiki#@mention)
+
+[@mention](https://github.com/spark710/Test/wiki#mention)
 
 ## Presets/Templates
 **Milestone Template**
