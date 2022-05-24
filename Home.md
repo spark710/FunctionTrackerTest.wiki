@@ -25,4 +25,10 @@ Good Github wiki example - [https://github.com/Netflix/Hystrix/wiki](https://git
 
 **Description**
 "type here"
+
+**SF998A Required**
+N/A
+
+**Version of SF998A (Design, Implementation) Required**
+N/A
 ```
