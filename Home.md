@@ -7,7 +7,7 @@ Github markdown syntax - [https://github.github.com/gfm/](https://github.github.
 Good Github wiki example - [https://github.com/Netflix/Hystrix/wiki](https://github.com/Netflix/Hystrix/wiki)
 ## Contents
 
-[Presets/Templates](https://github.com/spark710/Test/wiki#presetstemplates)
+[Presets/Templates](https://github.com/spark710/Test/wiki#presetstemplates)\n
 [@mention](https://github.com/spark710/Test/wiki#mention)
 
 ## Presets/Templates
