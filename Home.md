@@ -5,6 +5,9 @@ TESTIEE TEST
 Github markdown syntax - [https://github.github.com/gfm/](https://github.github.com/gfm/)
 
 Good Github wiki example - [https://github.com/Netflix/Hystrix/wiki](https://github.com/Netflix/Hystrix/wiki)
+
+Good Version control example - [https://github.com/github/docs/issues](https://github.com/github/docs/issues)
+
 ## Contents
 
 [Presets/Templates](https://github.com/spark710/Test/wiki#presetstemplates) |
